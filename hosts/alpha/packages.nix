@@ -25,12 +25,14 @@
 
     heroic
 
-		openbao
-		jq
+    openbao
+    jq
 
     # pkgs.stable.bitwarden-desktop
     # pkgs.stable.bitwarden-desktop
     bitwarden-desktop
+
+    openbao
   ];
 
   # nixpkgs.config.permittedInsecurePackages = [
